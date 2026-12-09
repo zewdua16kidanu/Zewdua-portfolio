@@ -1,0 +1,367 @@
+
+/* =========================
+   1. GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f2e9;
+    color: #222;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    color: #f06445;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #c9472c;
+    text-decoration: underline;
+}
+
+/* =========================
+   2. HEADER
+========================= */
+
+header {
+    background-color: #f06445;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    margin-bottom: 20px;
+}
+
+/* =========================
+   3. NAVIGATION
+========================= */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #222;
+}
+
+/* =========================
+   4. MAIN CONTENT
+========================= */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #f06445;
+    margin-bottom: 18px;
+}
+
+/* =========================
+   5. ARTICLES AND CARDS
+========================= */
+
+article {
+    background-color: #faf8f3;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #f06445;
+}
+
+article h3 {
+    color: #333;
+}
+
+article h4 {
+    color: #f06445;
+}
+
+/* =========================
+   6. IMAGES
+========================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+article img {
+    display: block;
+    max-width: 350px;
+    margin: 15px 0;
+}
+
+figure {
+    text-align: center;
+    margin: 20px;
+}
+
+figure img {
+    max-width: 250px;
+    border-radius: 50%;
+}
+
+/* =========================
+   7. LISTS
+========================= */
+
+ul, ol {
+    padding-left: 25px;
+    margin: 10px 0;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* =========================
+   8. TABLES
+========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #f06445;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #faf8f3;
+}
+
+/* =========================
+   9. FORMS
+========================= */
+
+form {
+    margin-top: 20px;
+}
+
+fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #f06445;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="url"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #f06445;
+    box-shadow: 0 0 5px rgba(240, 100, 69, 0.3);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #f06445;
+    margin-right: 6px;
+}
+
+input[type="color"] {
+    width: 60px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* =========================
+   10. BUTTONS
+========================= */
+
+button {
+    background-color: #f06445;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 5px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c9472c;
+}
+
+/* =========================
+   11. AUDIO AND VIDEO
+========================= */
+
+audio, video {
+    max-width: 100%;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* =========================
+   12. PROGRESS BARS
+========================= */
+
+progress {
+    width: 100%;
+    height: 18px;
+    accent-color: #f06445;
+}
+
+/* =========================
+   13. HORIZONTAL LINE
+========================= */
+
+hr {
+    border: none;
+    border-top: 2px solid #f06445;
+    margin: 25px 0;
+}
+
+/* =========================
+   14. BLOCKQUOTES
+========================= */
+
+blockquote {
+    background-color: #faf8f3;
+    border-left: 4px solid #f06445;
+    padding: 15px;
+    margin: 15px 0;
+    font-style: italic;
+}
+
+/* =========================
+   15. FOOTER
+========================= */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer a {
+    color: #f06445;
+}
+
+/* =========================
+   16. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    article {
+        padding: 15px;
+    }
+
+    article img {
+        max-width: 100%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+    button {
+        margin-bottom: 10px;
+    }
+}
